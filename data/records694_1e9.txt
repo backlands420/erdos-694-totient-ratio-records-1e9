@@ -1,0 +1,51 @@
+record n=1 fmin=1 fmax=2 ratio=2.000000000
+record n=4 fmin=5 fmax=12 ratio=2.400000000
+record n=6 fmin=7 fmax=18 ratio=2.571428571
+upto 10: totient_values=6 best_fmin=7 best_fmax=18 best=2.571428571 max_fmax=30
+record n=12 fmin=13 fmax=42 ratio=3.230769231
+record n=16 fmin=17 fmax=60 ratio=3.529411765
+record n=40 fmin=41 fmax=150 ratio=3.658536585
+record n=72 fmin=73 fmax=270 ratio=3.698630137
+record n=96 fmin=97 fmax=420 ratio=4.329896907
+upto 100: totient_values=38 best_fmin=97 best_fmax=420 best=4.329896907 max_fmax=420
+record n=192 fmin=193 fmax=840 ratio=4.352331606
+record n=240 fmin=241 fmax=1050 ratio=4.356846473
+record n=336 fmin=337 fmax=1470 ratio=4.362017804
+record n=432 fmin=433 fmax=1890 ratio=4.364896074
+record n=480 fmin=527 fmax=2310 ratio=4.383301708
+record n=576 fmin=577 fmax=2730 ratio=4.731369151
+upto 1000: totient_values=291 best_fmin=577 best_fmax=2730 best=4.731369151 max_fmax=4620
+record n=1152 fmin=1153 fmax=5460 ratio=4.735472680
+record n=3360 fmin=3361 fmax=16170 ratio=4.811068134
+record n=4800 fmin=4801 fmax=23100 ratio=4.811497605
+record n=5280 fmin=5281 fmax=25410 ratio=4.811588714
+record n=5760 fmin=5917 fmax=30030 ratio=5.075207031
+record n=7680 fmin=7681 fmax=39270 ratio=5.112615545
+upto 10000: totient_values=2374 best_fmin=7681 best_fmax=39270 best=5.112615545 max_fmax=46410
+record n=15360 fmin=15361 fmax=78540 ratio=5.112948376
+record n=17280 fmin=17557 fmax=90090 ratio=5.131286666
+record n=23040 fmin=23041 fmax=120120 ratio=5.213315394
+record n=57600 fmin=57601 fmax=300300 ratio=5.213451155
+record n=63360 fmin=63361 fmax=330330 ratio=5.213459384
+upto 100000: totient_values=20254 best_fmin=63361 best_fmax=330330 best=5.213459384 max_fmax=510510
+record n=103680 fmin=103681 fmax=570570 ratio=5.503129792
+record n=184320 fmin=184321 fmax=1021020 ratio=5.539357968
+record n=737280 fmin=737281 fmax=4084080 ratio=5.539380508
+record n=921600 fmin=921601 fmax=5105100 ratio=5.539382010
+upto 1000000: totient_values=180184 best_fmin=921601 best_fmax=5105100 best=5.539382010 max_fmax=5290740
+record n=1198080 fmin=1198081 fmax=6636630 ratio=5.539383397
+record n=1658880 fmin=1661809 fmax=9699690 ratio=5.836826013
+record n=4976640 fmin=4983889 fmax=29099070 ratio=5.838627225
+record n=6635520 fmin=6635521 fmax=38798760 ratio=5.847130919
+upto 10000000: totient_values=1634372 best_fmin=6635521 best_fmax=38798760 best=5.847130919 max_fmax=58198140
+record n=16588800 fmin=16588801 fmax=96996900 ratio=5.847131447
+record n=28200960 fmin=28200961 fmax=164894730 ratio=5.847131592
+record n=33177600 fmin=33177601 fmax=193993800 ratio=5.847131624
+record n=36495360 fmin=36510619 fmax=223092870 ratio=6.110355730
+record n=72990720 fmin=72990721 fmax=446185740 ratio=6.112910434
+upto 100000000: totient_values=15037909 best_fmin=72990721 best_fmax=446185740 best=6.112910434 max_fmax=601380780
+record n=145981440 fmin=145981441 fmax=892371480 ratio=6.112910476
+record n=218972160 fmin=218972161 fmax=1338557220 ratio=6.112910490
+record n=766402560 fmin=766402561 fmax=4684950270 ratio=6.112910510
+record n=985374720 fmin=985374721 fmax=6023507490 ratio=6.112910512
+upto 1000000000: totient_values=139847905 best_fmin=985374721 best_fmax=6023507490 best=6.112910512 max_fmax=6023507490
