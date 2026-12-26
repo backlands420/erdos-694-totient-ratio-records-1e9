@@ -1,0 +1,51 @@
+record n=1 fmin=1 fmax=2
+record n=4 fmin=5 fmax=12
+record n=6 fmin=7 fmax=18
+upto 10 totient_values=6
+record n=12 fmin=13 fmax=42
+record n=16 fmin=17 fmax=60
+record n=40 fmin=41 fmax=150
+record n=72 fmin=73 fmax=270
+record n=96 fmin=97 fmax=420
+upto 100 totient_values=38
+record n=192 fmin=193 fmax=840
+record n=240 fmin=241 fmax=1050
+record n=336 fmin=337 fmax=1470
+record n=432 fmin=433 fmax=1890
+record n=480 fmin=527 fmax=2310
+record n=576 fmin=577 fmax=2730
+upto 1000 totient_values=291
+record n=1152 fmin=1153 fmax=5460
+record n=3360 fmin=3361 fmax=16170
+record n=4800 fmin=4801 fmax=23100
+record n=5280 fmin=5281 fmax=25410
+record n=5760 fmin=5917 fmax=30030
+record n=7680 fmin=7681 fmax=39270
+upto 10000 totient_values=2374
+record n=15360 fmin=15361 fmax=78540
+record n=17280 fmin=17557 fmax=90090
+record n=23040 fmin=23041 fmax=120120
+record n=57600 fmin=57601 fmax=300300
+record n=63360 fmin=63361 fmax=330330
+upto 100000 totient_values=20254
+record n=103680 fmin=103681 fmax=570570
+record n=184320 fmin=184321 fmax=1021020
+record n=737280 fmin=737281 fmax=4084080
+record n=921600 fmin=921601 fmax=5105100
+upto 1000000 totient_values=180184
+record n=1198080 fmin=1198081 fmax=6636630
+record n=1658880 fmin=1661809 fmax=9699690
+record n=4976640 fmin=4983889 fmax=29099070
+record n=6635520 fmin=6635521 fmax=38798760
+upto 10000000 totient_values=1634372
+record n=16588800 fmin=16588801 fmax=96996900
+record n=28200960 fmin=28200961 fmax=164894730
+record n=33177600 fmin=33177601 fmax=193993800
+record n=36495360 fmin=36510619 fmax=223092870
+record n=72990720 fmin=72990721 fmax=446185740
+upto 100000000 totient_values=15037909
+record n=145981440 fmin=145981441 fmax=892371480
+record n=218972160 fmin=218972161 fmax=1338557220
+record n=766402560 fmin=766402561 fmax=4684950270
+record n=985374720 fmin=985374721 fmax=6023507490
+upto 1000000000 totient_values=139847905
